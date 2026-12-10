@@ -1,0 +1,12 @@
+# Reconstructed from notebook imports; historical versions were not supplied.
+numpy
+pandas
+scipy
+scikit-learn
+imbalanced-learn
+tensorflow
+matplotlib
+shap
+lime
+jupyterlab
+ipykernel
