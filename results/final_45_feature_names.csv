@@ -1,0 +1,46 @@
+No.,Feature name
+1,From Bank
+2,To Bank
+3,Amount Received
+4,Amount Paid
+5,Year
+6,Month
+7,Day
+8,Hour
+9,Receiving Currency_Australian Dollar
+10,Receiving Currency_Bitcoin
+11,Receiving Currency_Brazil Real
+12,Receiving Currency_Canadian Dollar
+13,Receiving Currency_Euro
+14,Receiving Currency_Mexican Peso
+15,Receiving Currency_Ruble
+16,Receiving Currency_Rupee
+17,Receiving Currency_Saudi Riyal
+18,Receiving Currency_Shekel
+19,Receiving Currency_Swiss Franc
+20,Receiving Currency_UK Pound
+21,Receiving Currency_US Dollar
+22,Receiving Currency_Yen
+23,Receiving Currency_Yuan
+24,Payment Currency_Australian Dollar
+25,Payment Currency_Bitcoin
+26,Payment Currency_Brazil Real
+27,Payment Currency_Canadian Dollar
+28,Payment Currency_Euro
+29,Payment Currency_Mexican Peso
+30,Payment Currency_Ruble
+31,Payment Currency_Rupee
+32,Payment Currency_Saudi Riyal
+33,Payment Currency_Shekel
+34,Payment Currency_Swiss Franc
+35,Payment Currency_UK Pound
+36,Payment Currency_US Dollar
+37,Payment Currency_Yen
+38,Payment Currency_Yuan
+39,Payment Format_ACH
+40,Payment Format_Bitcoin
+41,Payment Format_Cash
+42,Payment Format_Cheque
+43,Payment Format_Credit Card
+44,Payment Format_Reinvestment
+45,Payment Format_Wire

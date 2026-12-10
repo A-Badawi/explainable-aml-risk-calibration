@@ -1,0 +1,2 @@
+model,recall,tn,fp,fn,tp
+DNN + SMOTE,0.5,9601,387,6,6

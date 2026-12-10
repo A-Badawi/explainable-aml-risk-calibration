@@ -1,0 +1,4 @@
+comparison,spearman_rank_correlation
+Uncalibrated vs Platt,0.6944664031620553
+Uncalibrated vs Isotonic,0.502239789196311
+Platt vs Isotonic,0.6768115942028985

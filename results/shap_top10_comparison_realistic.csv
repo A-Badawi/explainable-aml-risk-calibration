@@ -1,0 +1,11 @@
+feature,mean_abs_shap_uncal,mean_abs_shap_platt,mean_abs_shap_iso,rank_uncal,rank_platt,rank_iso
+cat__Payment Format_ACH,0.19797759,0.00424134,0.00771247,1,1,2
+num__Amount Paid,0.06317326,0.00156612,0.00776774,2,2,1
+num__From Bank,0.04006852,0.00030366,0.001979,3,23,25
+num__Amount Received,0.03722624,0.00097983,0.00371842,4,3,5
+cat__Receiving Currency_US Dollar,0.02510664,0.00082956,0.00316406,5,4,8
+cat__Payment Format_Cheque,0.02424572,0.00035587,0.00196675,6,15,26
+cat__Receiving Currency_Euro,0.02158669,0.00071412,0.00270894,7,5,11
+cat__Payment Format_Credit Card,0.02037744,0.0003969,0.00280909,8,11,10
+cat__Payment Currency_Euro,0.01836749,0.00056571,0.00261226,9,7,13
+cat__Payment Currency_US Dollar,0.01781032,0.00069168,0.0036619,10,6,6

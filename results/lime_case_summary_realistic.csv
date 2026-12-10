@@ -1,0 +1,4 @@
+case,actual_label,uncalibrated_probability,platt_probability,isotonic_probability,main_lime_feature_groups
+True Positive,1,0.9957923,0.03433318862119346,0.23157895,"Payment format, amount, currency"
+False Positive,0,0.5981671,0.002869516379828661,0.0011506329,"Payment format, currency, temporal features"
+Borderline,0,0.49999586,0.0015446109648830468,0.0011506329,"Payment format, currency"

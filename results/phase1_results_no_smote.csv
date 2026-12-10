@@ -1,0 +1,5 @@
+model,recall,tn,fp,fn,tp
+DNN,0.08333333333333333,9625,363,11,1
+Decision Tree,0.0,9981,7,12,0
+Random Forest,0.0,9988,0,12,0
+XGBoost,0.0,9980,8,12,0

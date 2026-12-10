@@ -1,0 +1,3 @@
+model,recall,tn,fp,fn,tp
+DNN + SMOTE,0.9825,9338,262,7,393
+DNN (no SMOTE),0.9475,9600,0,21,379
